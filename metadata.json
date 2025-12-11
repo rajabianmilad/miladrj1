@@ -1,0 +1,5 @@
+{
+  "name": "Persian BMI AI",
+  "description": "A smart Body Mass Index calculator that provides personalized health analysis and a chat assistant using Google Gemini.",
+  "requestFramePermissions": []
+}
